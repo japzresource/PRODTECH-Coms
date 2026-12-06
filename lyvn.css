@@ -1,0 +1,34 @@
+/* LYVN wall — scoped under #lyvn-root, reuses PRODTECH variables (--pn --ln --bar --tx --mu --bl --ok --bad --ac) */
+#lyvn-root{display:none;flex-direction:column;gap:10px;color:var(--tx)}
+#lyvn-root.on{display:flex}
+#lyvn-root .lt{display:flex;flex-wrap:wrap;gap:8px;align-items:center;background:var(--pn);border:1px solid var(--ln);padding:10px}
+#lyvn-root .lt .st{font:13px 'Share Tech Mono',monospace;color:var(--mu)}#lyvn-root .lt .st b{color:var(--tx)}
+#lyvn-root .lt select,#lyvn-root .tl input,#lyvn-root .tl select{background:#0e1115;color:var(--tx);border:1px solid var(--ln);padding:6px;font:inherit}
+#lyvn-root .b.on{outline:2px solid #fff}#lyvn-root .sp{flex:1}
+#lyvn-root .gb{border:0;padding:6px 12px;color:#000;cursor:pointer;font:inherit;font-weight:600;border-radius:3px}
+#lyvn-root .gb.dim{opacity:.35}
+#lyvn-root .tag{display:inline-block;padding:1px 8px;font-size:12px;font-weight:700;color:#000;border-radius:3px}
+#lyvn-root .wall{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px}
+#lyvn-root .gh{grid-column:1/-1;font:600 13px 'Share Tech Mono',monospace;letter-spacing:.12em;color:var(--mu);margin-top:6px}
+#lyvn-root .tl{background:var(--pn);border:1px solid var(--ln);border-left:5px solid var(--gc,var(--ln));padding:8px;display:flex;flex-direction:column;gap:5px;cursor:pointer;position:relative}
+#lyvn-root .tl.off{opacity:.55}#lyvn-root .tl.warn{border-color:var(--ac)}#lyvn-root .tl.crit{border-color:var(--bad);animation:lvf 1s infinite}
+#lyvn-root .tl.sel{outline:2px solid var(--bl)}#lyvn-root .tl.mute{opacity:.25}
+@keyframes lvf{50%{background:#3b1518}}
+#lyvn-root .r{display:flex;justify-content:space-between;gap:6px;align-items:center}
+#lyvn-root .nm{background:none;border:0;border-bottom:1px dashed var(--ln);color:var(--tx);font:600 16px Rajdhani,sans-serif;width:100%;padding:0}
+#lyvn-root .m{height:12px;background:#000;position:relative;border:1px solid var(--ln)}
+#lyvn-root .m i{position:absolute;left:0;top:0;bottom:0;background:var(--ok)}#lyvn-root .m i.p{width:2px;background:#fff}
+#lyvn-root .m u{position:absolute;top:0;bottom:0;background:#3d7a5a;opacity:.6}
+#lyvn-root .clip{width:10px;height:10px;background:#2a2d33}#lyvn-root .clip.on{background:var(--bad)}
+#lyvn-root .db{font:12px 'Share Tech Mono',monospace;color:var(--mu)}
+#lyvn-root .scp{display:flex;gap:6px;align-items:center;font:12px 'Share Tech Mono',monospace;min-height:20px}
+#lyvn-root .scp b.warn{color:var(--ac)}#lyvn-root .scp b.crit{color:var(--bad)}
+#lyvn-root .pnl{background:var(--pn);border:1px solid var(--ln);padding:10px}
+#lyvn-root canvas{width:100%;height:150px;background:#000;display:block}
+#lyvn-root .strip{display:flex;gap:3px;align-items:flex-end;height:46px}
+#lyvn-root .strip i{flex:1;background:var(--ok);min-width:6px}
+#lyvn-root .feed{max-height:180px;overflow:auto;font:12px 'Share Tech Mono',monospace}
+#lyvn-root .feed div{padding:3px 0;border-bottom:1px solid var(--ln)}#lyvn-root .feed .critical{color:var(--bad)}#lyvn-root .feed .warning{color:var(--ac)}
+#lyvn-root .nv{background:#2a2d33;color:var(--ac);font-size:11px;padding:2px 8px;border-radius:3px}
+#lyvn-root details>summary{cursor:pointer;color:var(--mu)}
+body.lw #lyvn-root{position:fixed;inset:0;z-index:60;background:#000;padding:10px;overflow:auto}

@@ -231,7 +231,7 @@ html,body{overflow-x:hidden}
 <div class="mcol">
  <section class="mp"><h3>Musicians</h3><div class="mi"><input id="muN" placeholder="Name" maxlength="40"><input id="muR" placeholder="Part (e.g. Keys)" maxlength="30"><button class="b" id="muA">Add</button></div><div id="mus"></div></section>
  <section class="mp"><h3>OUT Systems</h3><div id="ous"></div><div class="hint">Do not use anything listed here. Right-click an item (or press and hold on a phone) to claim it is fixed.</div></section>
-</div></div></div></div>
+</div></div><div id="lyvn-root"></div></div></div>
 <div id="ctx"><button id="ctxFix">✔ Claim as fixed</button></div>
 <div id="call"><div class="top"><b id="cn" style="font-size:20px"></b><span class="mono" id="cc"></span></div>
 <div class="bn"></div>
@@ -602,4 +602,4 @@ const _om=openMembers;openMembers=async function(){await _om();const ml=$('ml');
 function setHH(){const h=document.querySelector('header');if(h)document.documentElement.style.setProperty('--hh',h.offsetHeight+'px')}
 initCtl();renderAll();$('mem').onclick=openMembers;initMon();initAuth();
 document.body.classList.add('fit');setHH();addEventListener('resize',setHH);
-   </script><script src="prodtech-patch.js"></script></body></html>
+   </script><script src="prodtech-patch.js"></script><script type="module" src="lyvn/lyvn-monitor.js"></script></body></html>
